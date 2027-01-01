@@ -1,22 +1,12 @@
 <div align="center">
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=850&height=60&lines=OM+SAPATE"
-    alt="Om Sapate"
-  />
-
-  <br/>
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=850&color=8BE9FD&center=true&vCenter=true&width=850&height=35&lines=CLOUD+%7C+CYBERSECURITY+%7C+OPEN+SOURCE;BUILDING%2C+SECURING%2C+LEARNING;ONE+COMMIT+AT+A+TIME."
-    alt="Cloud, cybersecurity and open source"
-  />
+  <img src="./banner.svg" alt="Om Sapate: cloud &amp; security, open source" width="100%"/>
 
   <br/><br/>
 
-  <a href="https://github.com/omsapate23"><img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=omsapate23&style=for-the-badge&color=0B7895&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/omsapate23"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=3DDC5A" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=3DDC5A" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=omsapate23&style=for-the-badge&color=1F8A36&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -74,8 +64,8 @@ A web application that connects volunteers with NGOs and helps coordinate commun
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Currently%20exploring-Cloud%20%26%20Cloud%20Security-0B7895?style=flat-square&logo=googlecloud&logoColor=white" alt="Currently exploring cloud and cloud security"/>
-  <img src="https://img.shields.io/badge/Hands--on-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Currently%20exploring-Cloud%20%26%20Cloud%20Security-1F8A36?style=flat-square&logo=googlecloud&logoColor=white" alt="Currently exploring cloud and cloud security"/>
+  <img src="https://img.shields.io/badge/Hands--on-Wireshark-1F8A36?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
 </p>
 
 ## `$ git status`
@@ -92,12 +82,12 @@ A web application that connects volunteers with NGOs and helps coordinate commun
 <div align="center">
 
   <img
-    src="https://github-stats-extended.vercel.app/api?username=omsapate23&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=D6EAF2&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=omsapate23&show_icons=true&hide_border=true&bg_color=000000&title_color=3DDC5A&icon_color=3DDC5A&text_color=C9F7D1&rank_icon=github"
     height="165"
     alt="GitHub stats"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=omsapate23&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=D6EAF2"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=omsapate23&layout=compact&hide_border=true&bg_color=000000&title_color=3DDC5A&text_color=C9F7D1"
     height="165"
     alt="Most used languages"
   />
@@ -105,7 +95,7 @@ A web application that connects volunteers with NGOs and helps coordinate commun
   <br/><br/>
 
   <img
-    src="https://streak-stats.demolab.com?user=omsapate23&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=D6EAF2&dates=8AAAB8&currStreakNum=FFFFFF&sideNums=FFFFFF"
+    src="https://streak-stats.demolab.com?user=omsapate23&hide_border=true&background=000000&ring=3DDC5A&fire=3DDC5A&currStreakLabel=3DDC5A&sideLabels=C9F7D1&dates=6FAF7B&currStreakNum=FFFFFF&sideNums=FFFFFF"
     width="70%"
     alt="GitHub contribution streak"
   />
@@ -128,8 +118,8 @@ A web application that connects volunteers with NGOs and helps coordinate commun
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0B7895?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-  <a href="https://github.com/omsapate23?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-Repositories-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Explore repositories"/></a>
+  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-1F8A36?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://github.com/omsapate23?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-Repositories-000000?style=for-the-badge&logo=github&logoColor=3DDC5A" alt="Explore repositories"/></a>
 
   <br/><br/>
   <i>“Stay curious. Build things. Break things safely. Learn. Repeat.”</i>
