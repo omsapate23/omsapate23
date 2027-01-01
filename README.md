@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/omsapate23/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=3DDC5A" alt="Instagram"/></a>
   <a href="https://x.com/omsapate23"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=3DDC5A" alt="X"/></a>
   <a href="mailto:omsapate3@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3DDC5A" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Discord-dash__181-000000?style=for-the-badge&logo=discord&logoColor=3DDC5A" alt="Discord: dash_181"/>
+  <a href="https://discord.com/users/1111005088744480868"><img src="https://img.shields.io/badge/Discord-dash__181-000000?style=for-the-badge&logo=discord&logoColor=3DDC5A" alt="Discord: dash_181"/></a>
   <img src="https://komarev.com/ghpvc/?username=omsapate23&style=for-the-badge&color=1F8A36&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
