@@ -1,27 +1,21 @@
 <div align="center">
 
-  <a href="https://github.com/omsapate23">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=820&height=65&lines=OM+SAPATE;CLOUD+%7C+SECURITY+%7C+OPEN+SOURCE"
-      alt="Om Sapate — Cloud, Security, Open Source"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=850&height=60&lines=OM+SAPATE"
+    alt="Om Sapate"
+  />
 
   <br/>
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=700&color=9ADCF0&center=true&vCenter=true&width=820&height=35&lines=Exploring+the+intersection+of+Cloud+%26+Security;Learning+by+building+and+breaking+things+(ethically);Open-source+enthusiast+%7C+Curious+problem+solver;One+commit+at+a+time."
-    alt="Animated introduction"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=850&color=8BE9FD&center=true&vCenter=true&width=850&height=35&lines=CLOUD+%7C+CYBERSECURITY+%7C+OPEN+SOURCE;BUILDING%2C+SECURING%2C+LEARNING;ONE+COMMIT+AT+A+TIME."
+    alt="Cloud, cybersecurity and open source"
   />
 
   <br/><br/>
 
-  <a href="https://github.com/omsapate23">
-    <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/omsapate23/">
-    <img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
-  </a>
+  <a href="https://github.com/omsapate23"><img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=omsapate23&style=for-the-badge&color=0B7895&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -56,8 +50,6 @@ I'm currently exploring **cloud computing and cybersecurity**, with a growing in
 
 ## `$ ./projects --featured`
 
-A few things I've worked on:
-
 ### [Protocol Cybersecurity Bootcamp 101](https://github.com/omsapate23/protocol-cybersecurity-101-bootcamp)
 A browser-accessible Ubuntu XFCE desktop environment powered by GitHub Codespaces — built to support hands-on cybersecurity learning.
 
@@ -88,8 +80,6 @@ A web application that connects volunteers with NGOs and helps coordinate commun
 
 ## `$ git status`
 
-I'm working towards becoming a better engineer through consistent practice and collaboration.
-
 - 🌱 Learning the foundations of cloud infrastructure and security.
 - 🔍 Exploring beginner-friendly open-source projects and contribution workflows.
 - 🧰 Improving my ability to build, document, test, and secure software.
@@ -102,12 +92,12 @@ I'm working towards becoming a better engineer through consistent practice and c
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=omsapate23&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=D6EAF2&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=omsapate23&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=D6EAF2&rank_icon=github"
     height="165"
     alt="GitHub stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=omsapate23&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=D6EAF2"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=omsapate23&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=D6EAF2"
     height="165"
     alt="Most used languages"
   />
@@ -122,29 +112,26 @@ I'm working towards becoming a better engineer through consistent practice and c
 
 </div>
 
-## `$ ./contributions --animate`
+## `$ ./contribution-snake.sh`
 
-<p align="center">
+<div align="center">
+
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
+
+</div>
 
 ## `$ connect --with om`
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/omsapate23/">
-    <img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0B7895?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-  </a>
-  <a href="https://github.com/omsapate23?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20my%20work-Repositories-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Explore repositories"/>
-  </a>
+  <a href="https://www.linkedin.com/in/omsapate23/"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0B7895?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://github.com/omsapate23?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-Repositories-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Explore repositories"/></a>
 
   <br/><br/>
-
   <i>“Stay curious. Build things. Break things safely. Learn. Repeat.”</i>
 
 </div>
