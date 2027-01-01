@@ -1,24 +1,20 @@
-<!--
-  Profile README for github.com/omsapate23
-  Replace or remove any section as your focus evolves.
--->
-
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:0B3B5A,100:00D9FF&height=190&section=header&text=OM%20SAPATE&fontSize=48&fontColor=EAFBFF&fontAlignY=38&desc= CLOUD%20SECURITY%20%7C%20OPEN%20SOURCE%20%7C%20BUILDING%20IN%20PUBLIC&descSize=13&descAlignY=60&animation=fadeIn"
-    width="100%"
-    alt="Animated cyber-themed header"
-  />
-
-  <a href="https://git.io/typing-svg">
+  <a href="https://github.com/omsapate23">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+intersection+of+Cloud+%26+Security;Learning+by+building+and+breaking+things+(ethically);Open-source+enthusiast+%7C+Curious+problem+solver;One+commit+at+a+time."
-      alt="Typing animation"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=820&height=65&lines=OM+SAPATE;CLOUD+%7C+SECURITY+%7C+OPEN+SOURCE"
+      alt="Om Sapate — Cloud, Security, Open Source"
     />
   </a>
 
   <br/>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=700&color=9ADCF0&center=true&vCenter=true&width=820&height=35&lines=Exploring+the+intersection+of+Cloud+%26+Security;Learning+by+building+and+breaking+things+(ethically);Open-source+enthusiast+%7C+Curious+problem+solver;One+commit+at+a+time."
+    alt="Animated introduction"
+  />
+
+  <br/><br/>
 
   <a href="https://github.com/omsapate23">
     <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
@@ -116,7 +112,7 @@ I'm working towards becoming a better engineer through consistent practice and c
     alt="Most used languages"
   />
 
-  <br/>
+  <br/><br/>
 
   <img
     src="https://streak-stats.demolab.com?user=omsapate23&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=D6EAF2&dates=8AAAB8&currStreakNum=FFFFFF&sideNums=FFFFFF"
@@ -125,6 +121,16 @@ I'm working towards becoming a better engineer through consistent practice and c
   />
 
 </div>
+
+## `$ ./contributions --animate`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/omsapate23/omsapate23/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</p>
 
 ## `$ connect --with om`
 
@@ -140,11 +146,5 @@ I'm working towards becoming a better engineer through consistent practice and c
   <br/><br/>
 
   <i>“Stay curious. Build things. Break things safely. Learn. Repeat.”</i>
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,55:0B3B5A,100:050816&height=100&section=footer"
-    width="100%"
-    alt="Footer wave"
-  />
 
 </div>
